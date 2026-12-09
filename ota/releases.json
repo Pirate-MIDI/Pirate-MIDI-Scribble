@@ -1,6 +1,44 @@
 {
   "releases": [
     {
+      "version": "2.0.0",
+      "family": "scribble",
+      "released_at": "2026-12-08T05:51:02Z",
+      "prerelease": false,
+      "channel": "stable",
+      "models": [
+        {
+          "model": "scribble",
+          "variants": [
+            {
+              "variant": 0,
+              "ota": false
+            }
+          ]
+        },
+        {
+          "model": "scribble-2",
+          "variants": [
+            {
+              "variant": 0,
+              "ota": true
+            }
+          ]
+        },
+        {
+          "model": "scribble-v2",
+          "variants": [
+            {
+              "variant": 0,
+              "ota": true
+            }
+          ]
+        }
+      ],
+      "git_sha": "88685fa",
+      "path": "v2.0.0"
+    },
+    {
       "version": "2.0.0-beta.8",
       "family": "scribble",
       "released_at": "2026-11-27T02:25:08Z",

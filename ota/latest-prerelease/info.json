@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0-beta.8",
+  "version": "2.0.0",
   "family": "scribble",
-  "released_at": "2026-11-27T02:25:08Z",
-  "prerelease": true,
-  "channel": "beta",
+  "released_at": "2026-12-08T05:51:02Z",
+  "prerelease": false,
+  "channel": "stable",
   "models": [
     {
       "model": "scribble",
@@ -33,6 +33,6 @@
       ]
     }
   ],
-  "git_sha": "c29f5d0",
-  "path": "v2.0.0-beta.8"
+  "git_sha": "88685fa",
+  "path": "v2.0.0"
 }
